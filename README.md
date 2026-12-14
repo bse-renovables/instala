@@ -11,3 +11,12 @@ el 31 de diciembre de 2026.
 El formulario escribe en la hoja `BSE · Referidos`, pestaña `CAMPANA`, a través del Apps
 Script de referidos (rama `pg: "CAM"`). Los ficheros se generan con `construir_instala.py`;
 no editar el HTML a mano.
+
+## Campaña de Navidad 2026 · Madrid
+
+- `nav26-ae/` (aerotermia) y `nav26-fv/` (fotovoltaica con batería): destino del QR de los flyers.
+  Formulario y, debajo, las condiciones completas de la promoción, tal cual las redactó BSE.
+- El formulario escribe en `BSE · Referidos`, pestaña `NAVIDAD`; cada visita, en `NAVIDAD_VISITAS`
+  (rama `pg: "NAV"` y `api=nav` del Apps Script de referidos). `SI` en `NAVIDAD_VISITAS!G1`
+  muestra el aviso de los 40 contratos alcanzados.
+- Se generan con `construir_navidad.py`; no editar el HTML a mano.
